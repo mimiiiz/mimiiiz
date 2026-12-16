@@ -2,7 +2,7 @@
 
 I'm based in Thailand and lead product at [fabPlane](https://fabplane.com). I design how builders go from an idea for a circuit board to files they can send for fabrication.
 
-One of our first projects was a replacement motherboard for a Sony VAIO P. Designing it taught us what the app needed: a way to see how boards connect, compare revisions, and check whether a board fits inside its enclosure. Getting the boards back took three weeks. Now we’re building the equipment to make that turnaround faster. [Watch the fabPlane demo](https://youtu.be/GIHz7_l_73I)
+One of our first projects was a replacement motherboard for a Sony VAIO P. Designing it taught us what the app needed: a way to see how boards connect, compare revisions, and check whether a board fits inside its enclosure. Getting the boards back took three weeks. Now we’re building the equipment to make that turnaround faster. [Explore fabPlane](https://fabplane.com)
 
 We also built PlayBridge, a wireless controller adapter for the original PlayStation.
 
